@@ -18,17 +18,17 @@
 
 ### 🚀 About Me
 
-AI Engineer & Data Scientist passionate about building data-driven products that solve real problems. I specialize in **Agentic AI**, **RAG systems**, and **machine learning production pipelines**. As an Indie Hacker, I build and ship projects in public, applying Lean Startup principles to ensure every technical solution delivers measurable business value.
+AI Engineer & Data Scientist passionate about building data-driven products that solve real problems. I specialize in **Agentic AI**, **MCP (Model Context Protocol) ecosystems**, **RAG systems**, and **machine learning production pipelines**. As an Indie Hacker, I build and ship projects in public, applying Lean Startup principles to ensure every technical solution delivers measurable value.
 
-My focus is on creating tools that users actually need — from bus comparators to AI-powered assistants.
+My focus is on creating tools that people actually use — from bus comparators to MCP servers and autonomous AI workflows.
 
 ---
 
 ### 🛠️ Tech Stack
 
-**Languages & Libraries:** Python, SQL, Pandas, Scikit-learn, NumPy, LangChain, LangGraph, CrewAI, Streamlit, Flask, HTML/CSS
+**Languages & Frameworks:** Python, TypeScript, JavaScript, SQL, Node.js, FastMCP, Pandas, Scikit-learn, NumPy, LangChain, LangGraph, CrewAI, Streamlit, Flask, HTML/CSS
 
-**AI & ML:** Agentic AI, Multi-agent Systems, RAG, Large Language Models, Machine Learning, Data Quality Monitoring
+**AI & Agentic Systems:** Model Context Protocol (MCP), Agentic Workflows, Multi-agent Systems, RAG, Large Language Models, Machine Learning, Data Quality Monitoring
 
 **DevOps & Cloud:** Azure, AWS, Docker, Git/GitHub, CI/CD
 
@@ -36,24 +36,32 @@ My focus is on creating tools that users actually need — from bus comparators 
 
 ---
 
-### 🌐 Indie Projects
+### 🌐 Indie & Open-Source Projects
 
 #### RoadToAbruzzo
 A free bus comparator connecting Rome (Tiburtina, Fiumicino) to Abruzzo cities (Pescara, L'Aquila, etc.). Born from the frustration of opening five different websites to compare schedules and prices. Completely independent — no investors or booking commissions. Built entirely by me with a full refactoring in 2025 (redesigned UI, multilingual support, best-price labels, scalable backend). Currently serving hundreds of monthly searches.
 
 🌐 [roadtoabruzzo.it](https://www.roadtoabruzzo.it)
 
-#### Prostate Cancer Predictor
-Improved an existing classifier's accuracy by **4%** for prostate cancer prediction at Bologna's Sant'Orsola Hospital, using a linear regression ML model. Academic research collaboration focused on real-world medical applications.
+#### Crescendo
+An autonomous SEO, GEO & organic growth plugin and 4-MCP server suite (Google Search Console, GA4, PageSpeed Insights, plus native crawler, SERP, and AI-search tools) for Claude Code, Antigravity CLI, and Codex CLI — built for zero-budget organic growth.
 
-🔗 [github.com/PSMA_PET_ML](https://bit.ly/PSMA_PET_ML)
+🔗 [github.com/CheckSim/Crescendo](https://github.com/CheckSim/Crescendo)
 
-#### wAIter
-An AI waiter for pizza restaurants — reimagining how small businesses can leverage conversational AI for order management and customer interaction.
+#### agent-bridge
+A zero-dependency CLI for seamless bidirectional memory and context handoffs between AI coding agents (Antigravity CLI and Claude Code), letting you switch tools mid-project without losing decisions or modified files.
 
-#### Other Projects
-- **RAG Chatbot for Office Of Cards** — AI-powered podcast documentation assistant  
-- **TrovaBorghi** — Utility webapp for exploring Italian villages  
+🔗 [github.com/CheckSim/agent-bridge](https://github.com/CheckSim/agent-bridge)
+
+#### caliper-mcp
+A local MCP server and closed-loop agentic workflow that turns natural language descriptions or hand-drawn sketches into watertight, 3D-printable `.stl` files via `build123d`, automated `trimesh` validation, and 4-view technical blueprint self-correction.
+
+🔗 [github.com/CheckSim/caliper-mcp](https://github.com/CheckSim/caliper-mcp)
+
+#### NewsletterAgenticOS
+A modular, human-in-the-loop agentic editorial workflow for Substack — turning terminal AI assistants into an editorial board covering topic scouting, outline sparring, copy-editing diffs, cover art direction, and draft-only publishing via MCP.
+
+🔗 [github.com/CheckSim/NewsletterAgenticOS](https://github.com/CheckSim/NewsletterAgenticOS)
 
 ---
 
